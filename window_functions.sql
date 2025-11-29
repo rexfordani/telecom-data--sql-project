@@ -1,0 +1,1 @@
+SELECT CustomerID, UsageDate, DataUsedGB, SUM(DataUsedGB) OVER (PARTITION BY CustomerID ORDER BY UsageDate) AS RunningTotal FROM CustomerUsage;

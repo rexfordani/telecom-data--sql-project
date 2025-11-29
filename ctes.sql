@@ -1,0 +1,1 @@
+WITH HighUsage AS (SELECT CustomerID, SUM(DataUsedGB) AS TotalData FROM CustomerUsage GROUP BY CustomerID) SELECT * FROM HighUsage;

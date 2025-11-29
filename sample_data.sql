@@ -1,0 +1,1 @@
+INSERT INTO Customers (FirstName, LastName, PhoneNumber, City, SignupDate) VALUES ('John','Doe','123456789','Accra','2023-01-01');

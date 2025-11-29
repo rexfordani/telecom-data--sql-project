@@ -1,0 +1,1 @@
+/* Churn logic */ SELECT * FROM Customers WHERE CustomerID IN (SELECT CustomerID FROM CustomerUsage WHERE DataUsedGB < 1);

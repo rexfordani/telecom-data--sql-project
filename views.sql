@@ -1,0 +1,1 @@
+CREATE VIEW CustomerTotals AS SELECT CustomerID, SUM(DataUsedGB) TotalData FROM CustomerUsage GROUP BY CustomerID;

@@ -1,0 +1,1 @@
+SELECT * FROM Customers c JOIN CustomerUsage u ON c.CustomerID = u.CustomerID;
